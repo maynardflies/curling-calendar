@@ -1,1 +1,662 @@
-[]
+[
+ {
+  "id": "world-men-20270326-1900",
+  "local": "2027-03-26T19:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "NED",
+    "b": "NOR",
+    "a_c": "NED",
+    "b_c": "NOR"
+   },
+   {
+    "a": "CHN",
+    "b": "KOR",
+    "a_c": "CHN",
+    "b_c": "KOR"
+   },
+   {
+    "a": "CAN",
+    "b": "USA",
+    "a_c": "CAN",
+    "b_c": "USA"
+   },
+   {
+    "a": "SUI",
+    "b": "DEN",
+    "a_c": "SUI",
+    "b_c": "DEN"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270327-1400",
+  "local": "2027-03-27T14:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "AUT",
+    "b": "CZE",
+    "a_c": "AUT",
+    "b_c": "CZE"
+   },
+   {
+    "a": "SWE",
+    "b": "ITA",
+    "a_c": "SWE",
+    "b_c": "ITA"
+   },
+   {
+    "a": "POL",
+    "b": "PHI",
+    "a_c": "POL",
+    "b_c": "PHI"
+   },
+   {
+    "a": "JPN",
+    "b": "GER",
+    "a_c": "JPN",
+    "b_c": "GER"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270327-1900",
+  "local": "2027-03-27T19:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "DEN",
+    "b": "AUS",
+    "a_c": "DEN",
+    "b_c": "AUS"
+   },
+   {
+    "a": "CAN",
+    "b": "SUI",
+    "a_c": "CAN",
+    "b_c": "SUI"
+   },
+   {
+    "a": "CHN",
+    "b": "NOR",
+    "a_c": "CHN",
+    "b_c": "NOR"
+   },
+   {
+    "a": "KOR",
+    "b": "NED",
+    "a_c": "KOR",
+    "b_c": "NED"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270328-0900",
+  "local": "2027-03-28T09:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "GER",
+    "b": "SCO",
+    "a_c": "GER",
+    "b_c": "SCO"
+   },
+   {
+    "a": "POL",
+    "b": "JPN",
+    "a_c": "POL",
+    "b_c": "JPN"
+   },
+   {
+    "a": "SWE",
+    "b": "CZE",
+    "a_c": "SWE",
+    "b_c": "CZE"
+   },
+   {
+    "a": "ITA",
+    "b": "AUT",
+    "a_c": "ITA",
+    "b_c": "AUT"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270328-1400",
+  "local": "2027-03-28T14:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "CHN",
+    "b": "CAN",
+    "a_c": "CHN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "NOR",
+    "b": "DEN",
+    "a_c": "NOR",
+    "b_c": "DEN"
+   },
+   {
+    "a": "SUI",
+    "b": "NED",
+    "a_c": "SUI",
+    "b_c": "NED"
+   },
+   {
+    "a": "USA",
+    "b": "AUS",
+    "a_c": "USA",
+    "b_c": "AUS"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270328-1900",
+  "local": "2027-03-28T19:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "SWE",
+    "b": "POL",
+    "a_c": "SWE",
+    "b_c": "POL"
+   },
+   {
+    "a": "CZE",
+    "b": "GER",
+    "a_c": "CZE",
+    "b_c": "GER"
+   },
+   {
+    "a": "JPN",
+    "b": "AUT",
+    "a_c": "JPN",
+    "b_c": "AUT"
+   },
+   {
+    "a": "PHI",
+    "b": "SCO",
+    "a_c": "PHI",
+    "b_c": "SCO"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270329-0900",
+  "local": "2027-03-29T09:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "NOR",
+    "b": "SUI",
+    "a_c": "NOR",
+    "b_c": "SUI"
+   },
+   {
+    "a": "NED",
+    "b": "USA",
+    "a_c": "NED",
+    "b_c": "USA"
+   },
+   {
+    "a": "AUS",
+    "b": "KOR",
+    "a_c": "AUS",
+    "b_c": "KOR"
+   },
+   {
+    "a": "DEN",
+    "b": "CAN",
+    "a_c": "DEN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270329-1400",
+  "local": "2027-03-29T14:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "CZE",
+    "b": "JPN",
+    "a_c": "CZE",
+    "b_c": "JPN"
+   },
+   {
+    "a": "AUT",
+    "b": "PHI",
+    "a_c": "AUT",
+    "b_c": "PHI"
+   },
+   {
+    "a": "SCO",
+    "b": "ITA",
+    "a_c": "SCO",
+    "b_c": "ITA"
+   },
+   {
+    "a": "GER",
+    "b": "POL",
+    "a_c": "GER",
+    "b_c": "POL"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270329-1900",
+  "local": "2027-03-29T19:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "KOR",
+    "b": "USA",
+    "a_c": "KOR",
+    "b_c": "USA"
+   },
+   {
+    "a": "SUI",
+    "b": "AUS",
+    "a_c": "SUI",
+    "b_c": "AUS"
+   },
+   {
+    "a": "NOR",
+    "b": "CAN",
+    "a_c": "NOR",
+    "b_c": "CAN"
+   },
+   {
+    "a": "NED",
+    "b": "CHN",
+    "a_c": "NED",
+    "b_c": "CHN"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270330-0900",
+  "local": "2027-03-30T09:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "ITA",
+    "b": "PHI",
+    "a_c": "ITA",
+    "b_c": "PHI"
+   },
+   {
+    "a": "JPN",
+    "b": "SCO",
+    "a_c": "JPN",
+    "b_c": "SCO"
+   },
+   {
+    "a": "CZE",
+    "b": "POL",
+    "a_c": "CZE",
+    "b_c": "POL"
+   },
+   {
+    "a": "AUT",
+    "b": "SWE",
+    "a_c": "AUT",
+    "b_c": "SWE"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270330-1400",
+  "local": "2027-03-30T14:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "CAN",
+    "b": "NED",
+    "a_c": "CAN",
+    "b_c": "NED"
+   },
+   {
+    "a": "USA",
+    "b": "CHN",
+    "a_c": "USA",
+    "b_c": "CHN"
+   },
+   {
+    "a": "KOR",
+    "b": "DEN",
+    "a_c": "KOR",
+    "b_c": "DEN"
+   },
+   {
+    "a": "AUS",
+    "b": "NOR",
+    "a_c": "AUS",
+    "b_c": "NOR"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270330-1900",
+  "local": "2027-03-30T19:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "POL",
+    "b": "AUT",
+    "a_c": "POL",
+    "b_c": "AUT"
+   },
+   {
+    "a": "PHI",
+    "b": "SWE",
+    "a_c": "PHI",
+    "b_c": "SWE"
+   },
+   {
+    "a": "ITA",
+    "b": "GER",
+    "a_c": "ITA",
+    "b_c": "GER"
+   },
+   {
+    "a": "SCO",
+    "b": "CZE",
+    "a_c": "SCO",
+    "b_c": "CZE"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270331-0900",
+  "local": "2027-03-31T09:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "USA",
+    "b": "DEN",
+    "a_c": "USA",
+    "b_c": "DEN"
+   },
+   {
+    "a": "KOR",
+    "b": "NOR",
+    "a_c": "KOR",
+    "b_c": "NOR"
+   },
+   {
+    "a": "NED",
+    "b": "AUS",
+    "a_c": "NED",
+    "b_c": "AUS"
+   },
+   {
+    "a": "CHN",
+    "b": "SUI",
+    "a_c": "CHN",
+    "b_c": "SUI"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270331-1400",
+  "local": "2027-03-31T14:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "PHI",
+    "b": "GER",
+    "a_c": "PHI",
+    "b_c": "GER"
+   },
+   {
+    "a": "ITA",
+    "b": "CZE",
+    "a_c": "ITA",
+    "b_c": "CZE"
+   },
+   {
+    "a": "AUT",
+    "b": "SCO",
+    "a_c": "AUT",
+    "b_c": "SCO"
+   },
+   {
+    "a": "SWE",
+    "b": "JPN",
+    "a_c": "SWE",
+    "b_c": "JPN"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270331-1900",
+  "local": "2027-03-31T19:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "AUS",
+    "b": "CHN",
+    "a_c": "AUS",
+    "b_c": "CHN"
+   },
+   {
+    "a": "DEN",
+    "b": "NED",
+    "a_c": "DEN",
+    "b_c": "NED"
+   },
+   {
+    "a": "USA",
+    "b": "SUI",
+    "a_c": "USA",
+    "b_c": "SUI"
+   },
+   {
+    "a": "CAN",
+    "b": "KOR",
+    "a_c": "CAN",
+    "b_c": "KOR"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270401-0900",
+  "local": "2027-04-01T09:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "SCO",
+    "b": "SWE",
+    "a_c": "SCO",
+    "b_c": "SWE"
+   },
+   {
+    "a": "GER",
+    "b": "AUT",
+    "a_c": "GER",
+    "b_c": "AUT"
+   },
+   {
+    "a": "PHI",
+    "b": "JPN",
+    "a_c": "PHI",
+    "b_c": "JPN"
+   },
+   {
+    "a": "POL",
+    "b": "ITA",
+    "a_c": "POL",
+    "b_c": "ITA"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270401-1400",
+  "local": "2027-04-01T14:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "SUI",
+    "b": "KOR",
+    "a_c": "SUI",
+    "b_c": "KOR"
+   },
+   {
+    "a": "AUS",
+    "b": "CAN",
+    "a_c": "AUS",
+    "b_c": "CAN"
+   },
+   {
+    "a": "DEN",
+    "b": "CHN",
+    "a_c": "DEN",
+    "b_c": "CHN"
+   },
+   {
+    "a": "NOR",
+    "b": "USA",
+    "a_c": "NOR",
+    "b_c": "USA"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270401-1900",
+  "local": "2027-04-01T19:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "JPN",
+    "b": "ITA",
+    "a_c": "JPN",
+    "b_c": "ITA"
+   },
+   {
+    "a": "SCO",
+    "b": "POL",
+    "a_c": "SCO",
+    "b_c": "POL"
+   },
+   {
+    "a": "GER",
+    "b": "SWE",
+    "a_c": "GER",
+    "b_c": "SWE"
+   },
+   {
+    "a": "CZE",
+    "b": "PHI",
+    "a_c": "CZE",
+    "b_c": "PHI"
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270402-1200-quarter-finals",
+  "local": "2027-04-02T12:00",
+  "label": "Quarter-finals",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270402-1800-quarter-finals",
+  "local": "2027-04-02T18:00",
+  "label": "Quarter-finals",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270403-1200-semi-finals",
+  "local": "2027-04-03T12:00",
+  "label": "Semi-finals",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270403-1800-semi-finals",
+  "local": "2027-04-03T18:00",
+  "label": "Semi-finals",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270404-1200-bronze-medal",
+  "local": "2027-04-04T12:00",
+  "label": "Bronze medal",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "world-men-20270404-1700-gold-medal",
+  "local": "2027-04-04T17:00",
+  "label": "Gold medal",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ }
+]
