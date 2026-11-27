@@ -454,16 +454,16 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "EST",
+    "b": "CZE",
+    "a_c": "EST",
+    "b_c": "CZE"
    },
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "POL",
+    "b": "LAT",
+    "a_c": "POL",
+    "b_c": "LAT"
    }
   ]
  },
@@ -474,16 +474,16 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "HUN",
+    "b": "GER",
+    "a_c": "HUN",
+    "b_c": "GER"
    },
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "KAZ",
+    "b": "PHI",
+    "a_c": "KAZ",
+    "b_c": "PHI"
    }
   ]
  },
@@ -494,10 +494,10 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "POL",
+    "b": "CZE",
+    "a_c": "POL",
+    "b_c": "CZE"
    }
   ]
  },
@@ -508,10 +508,10 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "HUN",
+    "b": "PHI",
+    "a_c": "HUN",
+    "b_c": "PHI"
    }
   ]
  },
@@ -522,10 +522,10 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "LAT",
+    "b": "EST",
+    "a_c": "LAT",
+    "b_c": "EST"
    }
   ]
  }

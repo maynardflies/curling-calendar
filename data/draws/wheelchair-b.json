@@ -266,16 +266,16 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "CZE",
+    "b": "POL",
+    "a_c": "CZE",
+    "b_c": "POL"
    },
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "LAT",
+    "b": "SUI",
+    "a_c": "LAT",
+    "b_c": "SUI"
    }
   ]
  },
@@ -286,16 +286,16 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "JPN",
+    "b": "POL",
+    "a_c": "JPN",
+    "b_c": "POL"
    },
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "ITA",
+    "b": "LAT",
+    "a_c": "ITA",
+    "b_c": "LAT"
    }
   ]
  },
