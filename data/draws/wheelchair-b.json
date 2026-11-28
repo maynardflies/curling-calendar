@@ -306,10 +306,10 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "POL",
+    "b": "ITA",
+    "a_c": "POL",
+    "b_c": "ITA"
    }
   ]
  },
@@ -320,10 +320,10 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "JPN",
+    "b": "LAT",
+    "a_c": "JPN",
+    "b_c": "LAT"
    }
   ]
  }
