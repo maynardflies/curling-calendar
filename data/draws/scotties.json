@@ -1,1 +1,674 @@
-[]
+[
+ {
+  "id": "scotties-20270212-1930-draw-1",
+  "local": "2027-02-12T19:30",
+  "label": "Draw 1",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "ON (Homan)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270213-0900-draw-2",
+  "local": "2027-02-13T09:00",
+  "label": "Draw 2",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "CAN (Einarson)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "BC (Reese-Hansen)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270213-1400-draw-3",
+  "local": "2027-02-13T14:00",
+  "label": "Draw 3",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "ON (Homan)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270213-1900-draw-4",
+  "local": "2027-02-13T19:00",
+  "label": "Draw 4",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "CAN (Einarson)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270214-0900-draw-5",
+  "local": "2027-02-14T09:00",
+  "label": "Draw 5",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "ON (Homan)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270214-1400-draw-6",
+  "local": "2027-02-14T14:00",
+  "label": "Draw 6",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "CAN (Einarson)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "BC (Reese-Hansen)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270215-0930-draw-7",
+  "local": "2027-02-15T09:30",
+  "label": "Draw 7",
+  "playoff": false,
+  "games": [
+   {
+    "a": "ON (Homan)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270215-1430-draw-8",
+  "local": "2027-02-15T14:30",
+  "label": "Draw 8",
+  "playoff": false,
+  "games": [
+   {
+    "a": "CAN (Einarson)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "BC (Reese-Hansen)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270215-1930-draw-9",
+  "local": "2027-02-15T19:30",
+  "label": "Draw 9",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "ON (Homan)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270216-0930-draw-10",
+  "local": "2027-02-16T09:30",
+  "label": "Draw 10",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "BC (Reese-Hansen)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "CAN (Einarson)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270216-1430-draw-11",
+  "local": "2027-02-16T14:30",
+  "label": "Draw 11",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "ON (Homan)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270216-1930-draw-12",
+  "local": "2027-02-16T19:30",
+  "label": "Draw 12",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "BC (Reese-Hansen)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "CAN (Einarson)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270217-0930-draw-13",
+  "local": "2027-02-17T09:30",
+  "label": "Draw 13",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "ON (Homan)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270217-1430-draw-14",
+  "local": "2027-02-17T14:30",
+  "label": "Draw 14",
+  "playoff": false,
+  "games": [
+   {
+    "a": "BC (Reese-Hansen)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "CAN (Einarson)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270217-1930-draw-15",
+  "local": "2027-02-17T19:30",
+  "label": "Draw 15",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270218-0930-draw-16",
+  "local": "2027-02-18T09:30",
+  "label": "Draw 16",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "BC (Reese-Hansen)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270218-1430-draw-17",
+  "local": "2027-02-18T14:30",
+  "label": "Draw 17",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "ON (Homan)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270218-1930-draw-18",
+  "local": "2027-02-18T19:30",
+  "label": "Draw 18",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "CAN (Einarson)",
+    "b": "BC (Reese-Hansen)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270219-1330-page-1-2-qualifier",
+  "local": "2027-02-19T13:30",
+  "label": "Page 1/2 Qualifier",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270219-1930-page-3-4-qualifier",
+  "local": "2027-02-19T19:30",
+  "label": "Page 3/4 Qualifier",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270220-1900-1-vs-2",
+  "local": "2027-02-20T19:00",
+  "label": "1 vs. 2",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270220-1300-3-vs-4",
+  "local": "2027-02-20T13:00",
+  "label": "3 vs. 4",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270221-1300-semifinal",
+  "local": "2027-02-21T13:00",
+  "label": "Semifinal",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "scotties-20270221-1900-final",
+  "local": "2027-02-21T19:00",
+  "label": "Final",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ }
+]

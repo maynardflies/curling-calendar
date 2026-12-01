@@ -1,1 +1,674 @@
-[]
+[
+ {
+  "id": "brier-20270226-1900-draw-1",
+  "local": "2027-02-26T19:00",
+  "label": "Draw 1",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "AB (Jacobs)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270227-1400-draw-2",
+  "local": "2027-02-27T14:00",
+  "label": "Draw 2",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "CAN (Dunstone)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "SK (Tardi)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270227-1900-draw-3",
+  "local": "2027-02-27T19:00",
+  "label": "Draw 3",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "AB (Jacobs)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270228-0900-draw-4",
+  "local": "2027-02-28T09:00",
+  "label": "Draw 4",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "CAN (Dunstone)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270228-1400-draw-5",
+  "local": "2027-02-28T14:00",
+  "label": "Draw 5",
+  "playoff": false,
+  "games": [
+   {
+    "a": "AB (Jacobs)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270228-1900-draw-6",
+  "local": "2027-02-28T19:00",
+  "label": "Draw 6",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "CAN (Dunstone)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "SK (Tardi)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270301-0900-draw-7",
+  "local": "2027-03-01T09:00",
+  "label": "Draw 7",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270301-1400-draw-8",
+  "local": "2027-03-01T14:00",
+  "label": "Draw 8",
+  "playoff": false,
+  "games": [
+   {
+    "a": "CAN (Dunstone)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "SK (Tardi)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270301-1900-draw-9",
+  "local": "2027-03-01T19:00",
+  "label": "Draw 9",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "AB (Jacobs)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270302-0900-draw-10",
+  "local": "2027-03-02T09:00",
+  "label": "Draw 10",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "SK (Tardi)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "CAN (Dunstone)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270302-1400-draw-11",
+  "local": "2027-03-02T14:00",
+  "label": "Draw 11",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "AB (Jacobs)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270302-1900-draw-12",
+  "local": "2027-03-02T19:00",
+  "label": "Draw 12",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "SK (Tardi)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "CAN (Dunstone)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270303-0900-draw-13",
+  "local": "2027-03-03T09:00",
+  "label": "Draw 13",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "AB (Jacobs)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270303-1400-draw-14",
+  "local": "2027-03-03T14:00",
+  "label": "Draw 14",
+  "playoff": false,
+  "games": [
+   {
+    "a": "SK (Tardi)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "CAN (Dunstone)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270303-1900-draw-15",
+  "local": "2027-03-03T19:00",
+  "label": "Draw 15",
+  "playoff": false,
+  "games": [
+   {
+    "a": "AB (Jacobs)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270304-0900-draw-16",
+  "local": "2027-03-04T09:00",
+  "label": "Draw 16",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "SK (Tardi)",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270304-1400-draw-17",
+  "local": "2027-03-04T14:00",
+  "label": "Draw 17",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "AB (Jacobs)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270304-1900-draw-18",
+  "local": "2027-03-04T19:00",
+  "label": "Draw 18",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "CAN (Dunstone)",
+    "b": "SK (Tardi)",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270305-1300-page-1-2-qualifier",
+  "local": "2027-03-05T13:00",
+  "label": "Page 1/2 Qualifier",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270305-1900-page-3-4-qualifier",
+  "local": "2027-03-05T19:00",
+  "label": "Page 3/4 Qualifier",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270306-1900-1-vs-2",
+  "local": "2027-03-06T19:00",
+  "label": "1 vs. 2",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270306-1300-3-vs-4",
+  "local": "2027-03-06T13:00",
+  "label": "3 vs. 4",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270307-1300-semifinal",
+  "local": "2027-03-07T13:00",
+  "label": "Semifinal",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "brier-20270307-1900-final",
+  "local": "2027-03-07T19:00",
+  "label": "Final",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBD",
+    "b": "TBD",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ }
+]
