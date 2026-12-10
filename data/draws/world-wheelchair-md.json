@@ -1,1 +1,754 @@
-[]
+[
+ {
+  "id": "world-wheelchair-md-20270302-1000",
+  "local": "2027-03-02T10:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "NOR",
+    "b": "ESP",
+    "a_c": "NOR",
+    "b_c": "ESP"
+   },
+   {
+    "a": "CZE",
+    "b": "TUR",
+    "a_c": "CZE",
+    "b_c": "TUR"
+   },
+   {
+    "a": "EST",
+    "b": "SCO",
+    "a_c": "EST",
+    "b_c": "SCO"
+   },
+   {
+    "a": "KOR",
+    "b": "TPE",
+    "a_c": "KOR",
+    "b_c": "TPE"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270302-1430",
+  "local": "2027-03-02T14:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "IRI",
+    "b": "CHN",
+    "a_c": "IRI",
+    "b_c": "CHN"
+   },
+   {
+    "a": "BRA",
+    "b": "USA",
+    "a_c": "BRA",
+    "b_c": "USA"
+   },
+   {
+    "a": "ENG",
+    "b": "ITA",
+    "a_c": "ENG",
+    "b_c": "ITA"
+   },
+   {
+    "a": "HUN",
+    "b": "POL",
+    "a_c": "HUN",
+    "b_c": "POL"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270302-1800",
+  "local": "2027-03-02T18:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "JPN",
+    "b": "CAN",
+    "a_c": "JPN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "AUS",
+    "b": "SVK",
+    "a_c": "AUS",
+    "b_c": "SVK"
+   },
+   {
+    "a": "FIN",
+    "b": "LAT",
+    "a_c": "FIN",
+    "b_c": "LAT"
+   },
+   {
+    "a": "FRA",
+    "b": "SUI",
+    "a_c": "FRA",
+    "b_c": "SUI"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270303-0930",
+  "local": "2027-03-03T09:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "USA",
+    "b": "ENG",
+    "a_c": "USA",
+    "b_c": "ENG"
+   },
+   {
+    "a": "CHN",
+    "b": "POL",
+    "a_c": "CHN",
+    "b_c": "POL"
+   },
+   {
+    "a": "HUN",
+    "b": "IRI",
+    "a_c": "HUN",
+    "b_c": "IRI"
+   },
+   {
+    "a": "BRA",
+    "b": "ITA",
+    "a_c": "BRA",
+    "b_c": "ITA"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270303-1300",
+  "local": "2027-03-03T13:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "SVK",
+    "b": "FIN",
+    "a_c": "SVK",
+    "b_c": "FIN"
+   },
+   {
+    "a": "CAN",
+    "b": "SUI",
+    "a_c": "CAN",
+    "b_c": "SUI"
+   },
+   {
+    "a": "FRA",
+    "b": "JPN",
+    "a_c": "FRA",
+    "b_c": "JPN"
+   },
+   {
+    "a": "AUS",
+    "b": "LAT",
+    "a_c": "AUS",
+    "b_c": "LAT"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270303-1600",
+  "local": "2027-03-03T16:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TUR",
+    "b": "EST",
+    "a_c": "TUR",
+    "b_c": "EST"
+   },
+   {
+    "a": "ESP",
+    "b": "TPE",
+    "a_c": "ESP",
+    "b_c": "TPE"
+   },
+   {
+    "a": "KOR",
+    "b": "NOR",
+    "a_c": "KOR",
+    "b_c": "NOR"
+   },
+   {
+    "a": "CZE",
+    "b": "SCO",
+    "a_c": "CZE",
+    "b_c": "SCO"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270303-2000",
+  "local": "2027-03-03T20:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "BRA",
+    "b": "POL",
+    "a_c": "BRA",
+    "b_c": "POL"
+   },
+   {
+    "a": "ITA",
+    "b": "HUN",
+    "a_c": "ITA",
+    "b_c": "HUN"
+   },
+   {
+    "a": "USA",
+    "b": "CHN",
+    "a_c": "USA",
+    "b_c": "CHN"
+   },
+   {
+    "a": "IRI",
+    "b": "ENG",
+    "a_c": "IRI",
+    "b_c": "ENG"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270304-0930",
+  "local": "2027-03-04T09:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "AUS",
+    "b": "SUI",
+    "a_c": "AUS",
+    "b_c": "SUI"
+   },
+   {
+    "a": "LAT",
+    "b": "FRA",
+    "a_c": "LAT",
+    "b_c": "FRA"
+   },
+   {
+    "a": "SVK",
+    "b": "CAN",
+    "a_c": "SVK",
+    "b_c": "CAN"
+   },
+   {
+    "a": "JPN",
+    "b": "FIN",
+    "a_c": "JPN",
+    "b_c": "FIN"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270304-1300",
+  "local": "2027-03-04T13:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "KOR",
+    "b": "TUR",
+    "a_c": "KOR",
+    "b_c": "TUR"
+   },
+   {
+    "a": "NOR",
+    "b": "CZE",
+    "a_c": "NOR",
+    "b_c": "CZE"
+   },
+   {
+    "a": "TPE",
+    "b": "EST",
+    "a_c": "TPE",
+    "b_c": "EST"
+   },
+   {
+    "a": "SCO",
+    "b": "ESP",
+    "a_c": "SCO",
+    "b_c": "ESP"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270304-1630",
+  "local": "2027-03-04T16:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "HUN",
+    "b": "USA",
+    "a_c": "HUN",
+    "b_c": "USA"
+   },
+   {
+    "a": "IRI",
+    "b": "BRA",
+    "a_c": "IRI",
+    "b_c": "BRA"
+   },
+   {
+    "a": "POL",
+    "b": "ENG",
+    "a_c": "POL",
+    "b_c": "ENG"
+   },
+   {
+    "a": "ITA",
+    "b": "CHN",
+    "a_c": "ITA",
+    "b_c": "CHN"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270304-2000",
+  "local": "2027-03-04T20:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "FRA",
+    "b": "SVK",
+    "a_c": "FRA",
+    "b_c": "SVK"
+   },
+   {
+    "a": "JPN",
+    "b": "AUS",
+    "a_c": "JPN",
+    "b_c": "AUS"
+   },
+   {
+    "a": "SUI",
+    "b": "FIN",
+    "a_c": "SUI",
+    "b_c": "FIN"
+   },
+   {
+    "a": "LAT",
+    "b": "CAN",
+    "a_c": "LAT",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270305-0930",
+  "local": "2027-03-05T09:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "TPE",
+    "b": "SCO",
+    "a_c": "TPE",
+    "b_c": "SCO"
+   },
+   {
+    "a": "EST",
+    "b": "ESP",
+    "a_c": "EST",
+    "b_c": "ESP"
+   },
+   {
+    "a": "CZE",
+    "b": "KOR",
+    "a_c": "CZE",
+    "b_c": "KOR"
+   },
+   {
+    "a": "TUR",
+    "b": "NOR",
+    "a_c": "TUR",
+    "b_c": "NOR"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270305-1300",
+  "local": "2027-03-05T13:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "POL",
+    "b": "ITA",
+    "a_c": "POL",
+    "b_c": "ITA"
+   },
+   {
+    "a": "ENG",
+    "b": "CHN",
+    "a_c": "ENG",
+    "b_c": "CHN"
+   },
+   {
+    "a": "BRA",
+    "b": "HUN",
+    "a_c": "BRA",
+    "b_c": "HUN"
+   },
+   {
+    "a": "USA",
+    "b": "IRI",
+    "a_c": "USA",
+    "b_c": "IRI"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270305-1630",
+  "local": "2027-03-05T16:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "SUI",
+    "b": "LAT",
+    "a_c": "SUI",
+    "b_c": "LAT"
+   },
+   {
+    "a": "FIN",
+    "b": "CAN",
+    "a_c": "FIN",
+    "b_c": "CAN"
+   },
+   {
+    "a": "AUS",
+    "b": "FRA",
+    "a_c": "AUS",
+    "b_c": "FRA"
+   },
+   {
+    "a": "SVK",
+    "b": "JPN",
+    "a_c": "SVK",
+    "b_c": "JPN"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270305-2000",
+  "local": "2027-03-05T20:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "EST",
+    "b": "CZE",
+    "a_c": "EST",
+    "b_c": "CZE"
+   },
+   {
+    "a": "TUR",
+    "b": "SCO",
+    "a_c": "TUR",
+    "b_c": "SCO"
+   },
+   {
+    "a": "NOR",
+    "b": "TPE",
+    "a_c": "NOR",
+    "b_c": "TPE"
+   },
+   {
+    "a": "ESP",
+    "b": "KOR",
+    "a_c": "ESP",
+    "b_c": "KOR"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270306-0930",
+  "local": "2027-03-06T09:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "ENG",
+    "b": "BRA",
+    "a_c": "ENG",
+    "b_c": "BRA"
+   },
+   {
+    "a": "USA",
+    "b": "ITA",
+    "a_c": "USA",
+    "b_c": "ITA"
+   },
+   {
+    "a": "IRI",
+    "b": "POL",
+    "a_c": "IRI",
+    "b_c": "POL"
+   },
+   {
+    "a": "CHN",
+    "b": "HUN",
+    "a_c": "CHN",
+    "b_c": "HUN"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270306-1300",
+  "local": "2027-03-06T13:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "FIN",
+    "b": "AUS",
+    "a_c": "FIN",
+    "b_c": "AUS"
+   },
+   {
+    "a": "SVK",
+    "b": "LAT",
+    "a_c": "SVK",
+    "b_c": "LAT"
+   },
+   {
+    "a": "JPN",
+    "b": "SUI",
+    "a_c": "JPN",
+    "b_c": "SUI"
+   },
+   {
+    "a": "CAN",
+    "b": "FRA",
+    "a_c": "CAN",
+    "b_c": "FRA"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270306-1630",
+  "local": "2027-03-06T16:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "SCO",
+    "b": "NOR",
+    "a_c": "SCO",
+    "b_c": "NOR"
+   },
+   {
+    "a": "KOR",
+    "b": "EST",
+    "a_c": "KOR",
+    "b_c": "EST"
+   },
+   {
+    "a": "ESP",
+    "b": "CZE",
+    "a_c": "ESP",
+    "b_c": "CZE"
+   },
+   {
+    "a": "TPE",
+    "b": "TUR",
+    "a_c": "TPE",
+    "b_c": "TUR"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270306-2000",
+  "local": "2027-03-06T20:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "ITA",
+    "b": "IRI",
+    "a_c": "ITA",
+    "b_c": "IRI"
+   },
+   {
+    "a": "HUN",
+    "b": "ENG",
+    "a_c": "HUN",
+    "b_c": "ENG"
+   },
+   {
+    "a": "CHN",
+    "b": "BRA",
+    "a_c": "CHN",
+    "b_c": "BRA"
+   },
+   {
+    "a": "POL",
+    "b": "USA",
+    "a_c": "POL",
+    "b_c": "USA"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270307-0930",
+  "local": "2027-03-07T09:30",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "LAT",
+    "b": "JPN",
+    "a_c": "LAT",
+    "b_c": "JPN"
+   },
+   {
+    "a": "FRA",
+    "b": "FIN",
+    "a_c": "FRA",
+    "b_c": "FIN"
+   },
+   {
+    "a": "CAN",
+    "b": "AUS",
+    "a_c": "CAN",
+    "b_c": "AUS"
+   },
+   {
+    "a": "SUI",
+    "b": "SVK",
+    "a_c": "SUI",
+    "b_c": "SVK"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270307-1300",
+  "local": "2027-03-07T13:00",
+  "label": "",
+  "playoff": false,
+  "games": [
+   {
+    "a": "CZE",
+    "b": "TPE",
+    "a_c": "CZE",
+    "b_c": "TPE"
+   },
+   {
+    "a": "SCO",
+    "b": "KOR",
+    "a_c": "SCO",
+    "b_c": "KOR"
+   },
+   {
+    "a": "TUR",
+    "b": "ESP",
+    "a_c": "TUR",
+    "b_c": "ESP"
+   },
+   {
+    "a": "NOR",
+    "b": "EST",
+    "a_c": "NOR",
+    "b_c": "EST"
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270307-1930-quarter-finals",
+  "local": "2027-03-07T19:30",
+  "label": "Quarter-finals",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   },
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   },
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   },
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270308-1000-semi-finals",
+  "local": "2027-03-08T10:00",
+  "label": "Semi-finals",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   },
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270308-1500-bronze",
+  "local": "2027-03-08T15:00",
+  "label": "Bronze",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "world-wheelchair-md-20270308-1500-gold",
+  "local": "2027-03-08T15:00",
+  "label": "Gold",
+  "playoff": true,
+  "games": [
+   {
+    "a": "TBC",
+    "b": "TBC",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ }
+]
