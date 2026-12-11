@@ -1,1 +1,128 @@
-[]
+[
+ {
+  "id": "rl-ottawa-20270204-1200-alpine-curling-club-v-typhoon-curling-club",
+  "local": "2027-02-04T12:00",
+  "label": "Alpine Curling Club v Typhoon Curling Club",
+  "playoff": false,
+  "games": [
+   {
+    "a": "Alpine Curling Club",
+    "b": "Typhoon Curling Club",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "rl-ottawa-20270204-1530-frontier-curling-club-v-northern-united",
+  "local": "2027-02-04T15:30",
+  "label": "Frontier Curling Club v Northern United",
+  "playoff": false,
+  "games": [
+   {
+    "a": "Frontier Curling Club",
+    "b": "Northern United",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "rl-ottawa-20270204-1900-maple-united-v-shield-curling-club",
+  "local": "2027-02-04T19:00",
+  "label": "Maple United v Shield Curling Club",
+  "playoff": false,
+  "games": [
+   {
+    "a": "Maple United",
+    "b": "Shield Curling Club",
+    "a_c": "CAN",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "rl-ottawa-20270205-1200-shield-curling-club-v-northern-united",
+  "local": "2027-02-05T12:00",
+  "label": "Shield Curling Club v Northern United",
+  "playoff": false,
+  "games": [
+   {
+    "a": "Shield Curling Club",
+    "b": "Northern United",
+    "a_c": "CAN",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "rl-ottawa-20270205-1530-frontier-curling-club-v-typhoon-curling-club",
+  "local": "2027-02-05T15:30",
+  "label": "Frontier Curling Club v Typhoon Curling Club",
+  "playoff": false,
+  "games": [
+   {
+    "a": "Frontier Curling Club",
+    "b": "Typhoon Curling Club",
+    "a_c": "",
+    "b_c": ""
+   }
+  ]
+ },
+ {
+  "id": "rl-ottawa-20270205-1900-alpine-curling-club-v-maple-united",
+  "local": "2027-02-05T19:00",
+  "label": "Alpine Curling Club v Maple United",
+  "playoff": false,
+  "games": [
+   {
+    "a": "Alpine Curling Club",
+    "b": "Maple United",
+    "a_c": "",
+    "b_c": "CAN"
+   }
+  ]
+ },
+ {
+  "id": "rl-ottawa-20270206-1200-seed-1-v-seed-6",
+  "local": "2027-02-06T12:00",
+  "label": "Seed 1 v Seed 6",
+  "playoff": true,
+  "games": []
+ },
+ {
+  "id": "rl-ottawa-20270206-1530-seed-2-v-seed-5",
+  "local": "2027-02-06T15:30",
+  "label": "Seed 2 v Seed 5",
+  "playoff": true,
+  "games": []
+ },
+ {
+  "id": "rl-ottawa-20270206-1900-seed-3-v-seed-4",
+  "local": "2027-02-06T19:00",
+  "label": "Seed 3 v Seed 4",
+  "playoff": true,
+  "games": []
+ },
+ {
+  "id": "rl-ottawa-20270207-1000-seed-1-v-seed-4",
+  "local": "2027-02-07T10:00",
+  "label": "Seed 1 v Seed 4",
+  "playoff": true,
+  "games": []
+ },
+ {
+  "id": "rl-ottawa-20270207-1300-seed-2-v-seed-3",
+  "local": "2027-02-07T13:00",
+  "label": "Seed 2 v Seed 3",
+  "playoff": true,
+  "games": []
+ },
+ {
+  "id": "rl-ottawa-20270207-1600-final",
+  "local": "2027-02-07T16:00",
+  "label": "Final",
+  "playoff": true,
+  "games": []
+ }
+]
