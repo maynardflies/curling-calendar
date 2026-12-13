@@ -548,34 +548,34 @@
   ]
  },
  {
-  "id": "junior-b-20261213-1600-men-qualifiers",
+  "id": "junior-b-20261213-1600-men-quarter-finals",
   "local": "2026-12-13T16:00",
-  "label": "Men Qualifiers",
+  "label": "Men Quarter-finals",
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "SWE",
+    "b": "KAZ",
+    "a_c": "SWE",
+    "b_c": "KAZ"
    },
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "CZE",
+    "b": "LAT",
+    "a_c": "CZE",
+    "b_c": "LAT"
    },
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "CHN",
+    "b": "HUN",
+    "a_c": "CHN",
+    "b_c": "HUN"
    },
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "GER",
+    "b": "TUR",
+    "a_c": "GER",
+    "b_c": "TUR"
    }
   ]
  },
@@ -586,16 +586,16 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "LAT",
+    "b": "KAZ",
+    "a_c": "LAT",
+    "b_c": "KAZ"
    },
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "HUN",
+    "b": "TUR",
+    "a_c": "HUN",
+    "b_c": "TUR"
    }
   ]
  },
@@ -606,11 +606,25 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "SWE",
+    "b": "CZE",
+    "a_c": "SWE",
+    "b_c": "CZE"
    },
+   {
+    "a": "CHN",
+    "b": "GER",
+    "a_c": "CHN",
+    "b_c": "GER"
+   }
+  ]
+ },
+ {
+  "id": "junior-b-20261214-1600-men-bronze",
+  "local": "2026-12-14T16:00",
+  "label": "Men Bronze",
+  "playoff": true,
+  "games": [
    {
     "a": "TBC",
     "b": "TBC",
@@ -620,17 +634,11 @@
   ]
  },
  {
-  "id": "junior-b-20261214-1600-men-medals",
+  "id": "junior-b-20261214-1600-men-gold",
   "local": "2026-12-14T16:00",
-  "label": "Men Medals",
+  "label": "Men Gold",
   "playoff": true,
   "games": [
-   {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
-   },
    {
     "a": "TBC",
     "b": "TBC",
