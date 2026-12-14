@@ -626,10 +626,10 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "CZE",
+    "b": "GER",
+    "a_c": "CZE",
+    "b_c": "GER"
    }
   ]
  },
@@ -640,10 +640,10 @@
   "playoff": true,
   "games": [
    {
-    "a": "TBC",
-    "b": "TBC",
-    "a_c": "",
-    "b_c": ""
+    "a": "SWE",
+    "b": "CHN",
+    "a_c": "SWE",
+    "b_c": "CHN"
    }
   ]
  },
